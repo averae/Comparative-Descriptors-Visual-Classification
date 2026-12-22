@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Downloaded datasets and generated experiment artifacts
+data/cifar100/
+results/*.json
+results/*.csv
+results/*.png
