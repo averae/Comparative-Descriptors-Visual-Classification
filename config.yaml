@@ -3,7 +3,7 @@ device: null
 results_dir: results
 
 model:
-  name: ViT-B-32
+  name: ViT-B-32-quickgelu
   pretrained: openai
 
 dataset:
@@ -14,7 +14,7 @@ dataset:
 
 descriptors:
   source: file
-  path: data/example_descriptors.json
+  path: data/authors_comparative_descriptors.json
   top_n: 5
   # For source: api, configure an OpenAI-compatible endpoint and set its key
   # in the environment variable named by api_key_env.

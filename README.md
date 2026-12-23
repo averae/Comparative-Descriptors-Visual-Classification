@@ -156,3 +156,53 @@ Please cite the paper when building on this educational implementation:
 ```
 
 Thanks to the paper's authors for their research and for making their [official implementation](https://github.com/hk1ee/Comparative-CLIP) available. This independent project is not affiliated with them.
+
+
+## Experimental Results
+
+The implementation was evaluated on the complete CIFAR-100
+test set containing 10,000 images across 100 classes.
+
+**Model:** OpenCLIP ViT-B/32 with QuickGELU
+
+| Method | Top-1 Accuracy | Top-5 Accuracy |
+|---|---:|---:|
+| Baseline CLIP | 62.32% | 87.00% |
+| Comparative Descriptors | 64.51% | 88.69% |
+| Comparative Descriptors + Filtering | 62.04% | 87.58% |
+
+The comparative descriptor approach improved Top-1 accuracy
+by 2.19 percentage points compared with baseline CLIP.
+
+The filtering approach did not improve Top-1 accuracy under
+the current experimental settings.
+
+### Experimental Configuration
+
+- Dataset: CIFAR-100
+- Evaluation images: 10,000
+- Number of classes: 100
+- CLIP model: ViT-B/32 with QuickGELU
+- Support images per class: 1
+- Maximum filtered descriptors per class: 5
+- Random seed: 42
+
+### Source of Comparative Descriptors
+
+The comparative descriptors were obtained from the original
+authors' repository:
+
+https://github.com/hankyeol/Comparative-CLIP
+
+The descriptors were converted into the JSON format required
+by this implementation without modifying their textual content.
+
+This repository is an educational implementation and partial
+reproduction of the research paper:
+
+"Enhancing Visual Classification using Comparative Descriptors"
+(WACV 2025).
+
+The original authors' descriptors and research contributions
+are acknowledged. The reported results are from this
+implementation and are not the authors' published results.

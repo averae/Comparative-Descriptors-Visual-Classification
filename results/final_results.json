@@ -1,0 +1,17 @@
+{
+  "dataset": "CIFAR-100",
+  "model": "ViT-B-32-quickgelu",
+  "evaluation_images": 10000,
+  "baseline": {
+    "top1_accuracy": 0.6232,
+    "top5_accuracy": 0.87
+  },
+  "comparative": {
+    "top1_accuracy": 0.6451,
+    "top5_accuracy": 0.8869
+  },
+  "filtering": {
+    "top1_accuracy": 0.6204,
+    "top5_accuracy": 0.8758
+  }
+}
