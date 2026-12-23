@@ -1,0 +1,52 @@
+{
+  "apple": {
+    "orange": [
+      "smooth red or green skin",
+      "a rounded shape with a shallow stem cavity"
+    ],
+    "pear": [
+      "a rounded body that narrows near the stem",
+      "smooth red or green skin"
+    ]
+  },
+  "bicycle": {
+    "motorcycle": [
+      "pedals and a chain drive",
+      "no engine or exhaust"
+    ],
+    "bus": [
+      "two visible wheels and a lightweight frame",
+      "a person-sized seat rather than a passenger cabin"
+    ]
+  },
+  "bus": {
+    "bicycle": [
+      "a large enclosed passenger body",
+      "multiple rows of windows"
+    ],
+    "train": [
+      "a road vehicle with rubber tires",
+      "a single vehicle body rather than connected rail cars"
+    ]
+  },
+  "orange": {
+    "apple": [
+      "orange-colored pebbled rind",
+      "a small circular indentation at the stem end"
+    ],
+    "pear": [
+      "a nearly spherical shape",
+      "a dimpled orange rind"
+    ]
+  },
+  "pear": {
+    "apple": [
+      "a narrow neck and wider lower body",
+      "a tapered silhouette"
+    ],
+    "orange": [
+      "a smooth, non-pebbled skin",
+      "a narrower upper neck"
+    ]
+  }
+}

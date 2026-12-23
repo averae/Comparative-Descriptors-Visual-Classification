@@ -1,0 +1,26 @@
+seed: 42
+device: null
+results_dir: results
+
+model:
+  name: ViT-B-32-quickgelu
+  pretrained: openai
+
+dataset:
+  data_dir: data/cifar100
+  evaluation_images: 1000
+  support_images_per_class: 1
+  batch_size: 64
+
+descriptors:
+  source: file
+  path: data/authors_comparative_descriptors.json
+  top_n: 5
+  # For source: api, configure an OpenAI-compatible endpoint and set its key
+  # in the environment variable named by api_key_env.
+  base_url: https://api.openai.com/v1
+  model: gpt-4o-mini
+  api_key_env: LLM_API_KEY
+
+filtering:
+  top_k: 5
